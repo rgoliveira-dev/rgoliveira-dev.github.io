@@ -12,7 +12,7 @@ Uma página só, dividida em seções:
 
 1. **Abertura:** foto, nome, posicionamento e chamadas para projetos e contato.
 2. **Sobre mim:** a passagem da gestão de um negócio próprio para a engenharia de software.
-3. **Projetos selecionados:** AquaAlert, API do Relatório de Investimentos, StudyRound e Coletor de PDFs, cada um com problema, solução, tecnologias, minha contribuição, situação atual e links.
+3. **Projetos selecionados:** AquaAlert, AgroTech, API do Relatório de Investimentos, StudyRound e Coletor de PDFs, cada um com problema, solução, tecnologias, minha contribuição, situação atual e links.
 4. **Tecnologias e aprendizado:** separado entre o que já usei, o que estou estudando e o que vem a seguir.
 5. **Trajetória:** linha do tempo curta, de julho de 2026 ao próximo passo.
 6. **Contato:** e-mail com `mailto`, botão de copiar, LinkedIn e GitHub.
@@ -88,8 +88,8 @@ As cores ficam em variáveis no bloco `@theme` do `input.css`. O Tailwind transf
 
 - Nenhuma barra de porcentagem, contador ou depoimento. Tecnologias aparecem em três grupos: usei em projetos, estudando agora e próximos estudos.
 - Cada projeto diz o tipo (individual, em grupo, protótipo, MVP) e a situação real. O AquaAlert credita a equipe inteira. O StudyRound informa que a base foi criada com apoio do Google AI Studio e que login, sincronização e testes ainda não existem.
-- Só o AquaAlert tem botão de demonstração, porque é o único com versão publicada e acessível.
-- As imagens dos projetos são capturas reais: o simulador do AquaAlert, a documentação gerada pelo FastAPI e a tela do StudyRound rodando localmente. O Coletor de PDFs não tem interface, então aparece só o fluxo descrito no README dele.
+- Só o AquaAlert e o AgroTech têm botão de demonstração, porque são os únicos com versão publicada e acessível.
+- As imagens dos projetos são capturas reais: o simulador do AquaAlert, a página inicial do AgroTech, a documentação gerada pelo FastAPI e a tela do StudyRound rodando localmente. O Coletor de PDFs não tem interface, então aparece só o fluxo descrito no README dele.
 
 ### Formulário de contato
 

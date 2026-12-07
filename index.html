@@ -247,7 +247,7 @@
             <p class="eyebrow">Projetos selecionados</p>
             <h2 id="titulo-projetos" class="mt-3 text-3xl font-semibold tracking-tight">O que já construí</h2>
             <p class="mt-4 max-w-2xl leading-relaxed text-mute">
-              Quatro projetos com tipos diferentes: individual, em grupo, protótipo e MVP. As imagens são capturas reais
+              Cinco projetos com tipos diferentes: individual, em grupo, protótipo e MVP. As imagens são capturas reais
               das aplicações rodando.
             </p>
           </div>
@@ -309,6 +309,58 @@
                 />
                 <figcaption class="mt-3 text-center text-xs text-mute">Simulador do app com alerta de temporal.</figcaption>
               </figure>
+            </article>
+
+            <!-- AgroTech -->
+            <article aria-labelledby="p-agrotech" class="grid gap-8 rounded-2xl border border-line bg-panel p-6 md:p-8 [&>*]:min-w-0" data-reveal>
+              <div>
+                <ul class="flex flex-wrap gap-2" aria-label="Tipo de projeto">
+                  <li class="tag tag-accent">Acadêmico em grupo</li>
+                  <li class="tag">FIAP · Projeto integrador</li>
+                  <li class="tag">Sprints 1 a 3 com nota máxima</li>
+                </ul>
+                <h3 id="p-agrotech" class="mt-4 text-2xl font-semibold">AgroTech</h3>
+                <p class="mt-1 text-mute">Monitoramento do solo que diz ao pequeno produtor quando irrigar e quanta água aplicar.</p>
+              </div>
+              <figure>
+                <img
+                  src="assets/img/agrotech-inicio.webp"
+                  width="1200"
+                  height="703"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Página inicial do AgroTech com o título Irrigar na hora certa, com a água na medida, ilustração de plantação com sensores no solo e o cartão do Talhão 1 mostrando 9,8 kPa em Atenção"
+                  class="w-full rounded-lg border border-line"
+                />
+                <figcaption class="mt-2 text-xs text-mute">Página inicial do site publicado. O painel usa dados simulados.</figcaption>
+              </figure>
+              <dl class="grid gap-x-10 gap-y-4 text-sm leading-relaxed md:grid-cols-2">
+                <div>
+                  <dt class="font-medium text-ice">Problema</dt>
+                  <dd class="text-mute">O pequeno e o médio produtor irrigam por estimativa, e as soluções de monitoramento esbarram em custo, complexidade e conhecimento técnico.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Solução</dt>
+                  <dd class="text-mute">Sensores medem a tensão da água no solo e o sistema compara com o perfil da área para recomendar quando irrigar. A calculadora (método da FAO 56) diz quanta água aplicar e por quanto tempo.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Tecnologias</dt>
+                  <dd class="text-mute">HTML, Tailwind CSS 4, JavaScript puro e deploy automático no GitHub Pages com GitHub Actions.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Minha contribuição</dt>
+                  <dd class="text-mute">Coordenação técnica do grupo de cinco integrantes: repositório, revisão, build, integração das páginas, deploy e entrega das quatro sprints.</dd>
+                </div>
+                <div class="md:col-span-2">
+                  <dt class="font-medium text-ice">Situação</dt>
+                  <dd class="text-mute">Sprint 4 entregue em dezembro de 2026, com Fale Conosco validado, calculadora de irrigação e usabilidade nas cinco páginas. Processamento em Python e sensores reais estão previstos para as próximas fases.</dd>
+                </div>
+              </dl>
+              <ul class="flex flex-wrap gap-3" aria-label="Links do AgroTech">
+                <li><a class="btn btn-primary" href="https://rgoliveira-dev.github.io/agrotech/">Abrir demonstração</a></li>
+                <li><a class="btn btn-ghost" href="https://github.com/rgoliveira-dev/agrotech">Repositório</a></li>
+                <li><a class="btn btn-ghost" href="https://www.youtube.com/watch?v=GWJRU9CrTBA">Pitch Vídeo</a></li>
+              </ul>
             </article>
 
             <!-- API Relatório de Investimentos -->
@@ -570,6 +622,12 @@
               <p class="font-mono text-xs text-steel">nov 2026</p>
               <h3 class="mt-1 font-semibold">Liderança técnica em grupo</h3>
               <p class="mt-1 text-sm leading-relaxed text-mute">AquaAlert na Global Solution da FIAP, com uma equipe de cinco pessoas.</p>
+            </li>
+            <li class="relative">
+              <span class="absolute top-1.5 -left-[29px] h-2.5 w-2.5 rounded-full bg-deep ring-4 ring-ink" aria-hidden="true"></span>
+              <p class="font-mono text-xs text-steel">dez 2026</p>
+              <h3 class="mt-1 font-semibold">AgroTech publicado</h3>
+              <p class="mt-1 text-sm leading-relaxed text-mute">Quarta sprint do projeto integrador da FIAP, com calculadora de irrigação e deploy automático pelo GitHub Actions.</p>
             </li>
             <li class="relative">
               <span class="absolute top-1.5 -left-[29px] h-2.5 w-2.5 rounded-full bg-sage ring-4 ring-ink" aria-hidden="true"></span>
