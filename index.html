@@ -247,12 +247,63 @@
             <p class="eyebrow">Projetos selecionados</p>
             <h2 id="titulo-projetos" class="mt-3 text-3xl font-semibold tracking-tight">O que já construí</h2>
             <p class="mt-4 max-w-2xl leading-relaxed text-mute">
-              Cinco projetos com tipos diferentes: individual, em grupo, protótipo e MVP. As imagens são capturas reais
+              Seis projetos com tipos diferentes: individual, em grupo, protótipo e MVP. As imagens são capturas reais
               das aplicações rodando.
             </p>
           </div>
 
           <div class="mt-12 space-y-10">
+            <!-- Orquestrador IA -->
+            <article aria-labelledby="p-orquestrador" class="grid gap-8 rounded-2xl border border-line bg-panel p-6 [&>*]:min-w-0 md:p-8" data-reveal>
+              <div>
+                <ul class="flex flex-wrap gap-2" aria-label="Tipo de projeto">
+                  <li class="tag tag-accent">Projeto próprio</li>
+                  <li class="tag">IA aplicada</li>
+                  <li class="tag">Publicado</li>
+                </ul>
+                <h3 id="p-orquestrador" class="mt-4 text-2xl font-semibold">Orquestrador IA</h3>
+                <p class="mt-1 text-mute">Painel local que coordena Claude Code, GPT e Muse em uma única fila de tarefas.</p>
+              </div>
+              <figure>
+                <img
+                  src="assets/img/orquestrador-painel.svg"
+                  width="1200"
+                  height="1013"
+                  loading="lazy"
+                  decoding="async"
+                  alt="Painel do Orquestrador IA em modo demonstração, com tarefas resolvidas do Claude Code e do GPT e uma tarefa aguardando o Muse"
+                  class="w-full rounded-lg border border-line"
+                />
+                <figcaption class="mt-2 text-xs text-mute">Captura real do painel em modo demonstração, sem chave e sem custo.</figcaption>
+              </figure>
+              <dl class="grid gap-x-10 gap-y-4 text-sm leading-relaxed md:grid-cols-2">
+                <div>
+                  <dt class="font-medium text-ice">Problema</dt>
+                  <dd class="text-mute">Usar agentes de IA separados obriga a acompanhar cada tarefa em um lugar diferente e aumenta o risco de duas execuções de código alterarem o mesmo arquivo ao mesmo tempo.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Solução</dt>
+                  <dd class="text-mute">O painel recebe a tarefa, escolhe o trabalhador, acompanha o estado em tempo real e registra o resultado. Em repositório Git limpo, cada tarefa do Claude Code roda em um git worktree próprio. Sem isolamento seguro, roda uma por vez. Tarefa interrompida descarta o workspace parcial antes de voltar para a fila.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Tecnologias</dt>
+                  <dd class="text-mute">Python, FastAPI, SQLite, SSE, HTML, CSS e JavaScript, com Claude Code pela linha de comando e GPT pela API da OpenAI.</dd>
+                </div>
+                <div>
+                  <dt class="font-medium text-ice">Minha contribuição</dt>
+                  <dd class="text-mute">Definição do produto, arquitetura, regras de roteamento, testes no Windows, revisão de segurança e publicação. Construído com apoio de IA como tutora de desenvolvimento.</dd>
+                </div>
+                <div class="md:col-span-2">
+                  <dt class="font-medium text-ice">Situação</dt>
+                  <dd class="text-mute">Versão 1.1.0 publicada em dezembro de 2026, com 20 testes automatizados e qualidade verificada em Windows e Linux com Python 3.11 e 3.12. O Muse ainda exige resolução manual porque não há API pública para esta integração.</dd>
+                </div>
+              </dl>
+              <ul class="flex flex-wrap gap-3" aria-label="Links do Orquestrador IA">
+                <li><a class="btn btn-primary" href="https://github.com/rgoliveira-dev/orquestrador-ia">Repositório</a></li>
+                <li><a class="btn btn-ghost" href="https://www.linkedin.com/feed/update/urn:li:share:7538001431128092672/">Publicação no LinkedIn</a></li>
+              </ul>
+            </article>
+
             <!-- AquaAlert -->
             <article aria-labelledby="p-aquaalert" class="grid gap-8 rounded-2xl border border-line bg-panel p-6 [&>*]:min-w-0 md:grid-cols-[minmax(0,1fr)_17rem] md:p-8" data-reveal>
               <div>
@@ -559,13 +610,14 @@
             <div class="rounded-xl border border-line bg-panel p-6">
               <h3 class="font-semibold text-sage">Usei em projetos</h3>
               <ul class="mt-4 space-y-2 text-sm text-mute">
-                <li><span class="text-ice">Python</span> · FastAPI, Pydantic</li>
+                <li><span class="text-ice">Python</span> · FastAPI, Pydantic, pytest</li>
                 <li><span class="text-ice">SQL</span> · SQLite, agregações e JOINs</li>
                 <li><span class="text-ice">APIs REST</span> · criar e consumir</li>
                 <li><span class="text-ice">JavaScript</span> · DOM e eventos</li>
                 <li><span class="text-ice">HTML e CSS</span> · semântica, Flexbox, Grid</li>
                 <li><span class="text-ice">Node.js</span> · Playwright</li>
-                <li><span class="text-ice">Git e GitHub</span></li>
+                <li><span class="text-ice">Git e GitHub</span> · worktrees e Actions</li>
+                <li><span class="text-ice">SSE</span> · atualização em tempo real</li>
               </ul>
             </div>
             <div class="rounded-xl border border-line bg-panel p-6">
@@ -634,6 +686,12 @@
               <p class="font-mono text-xs text-steel">dez 2026</p>
               <h3 class="mt-1 font-semibold">Primeira API no ar</h3>
               <p class="mt-1 text-sm leading-relaxed text-mute">API Relatório de Investimentos publicada na Vercel, com banco Postgres e testes automatizados rodando no GitHub Actions.</p>
+            </li>
+            <li class="relative">
+              <span class="absolute top-1.5 -left-[29px] h-2.5 w-2.5 rounded-full bg-deep ring-4 ring-ink" aria-hidden="true"></span>
+              <p class="font-mono text-xs text-steel">dez 2026</p>
+              <h3 class="mt-1 font-semibold">Orquestrador IA publicado</h3>
+              <p class="mt-1 text-sm leading-relaxed text-mute">Painel local em FastAPI para coordenar Claude Code, GPT e Muse, com fila persistida, atualização em tempo real, isolamento por git worktree e testes em Windows e Linux.</p>
             </li>
             <li class="relative">
               <span class="absolute top-1.5 -left-[29px] h-2.5 w-2.5 rounded-full bg-sage ring-4 ring-ink" aria-hidden="true"></span>
